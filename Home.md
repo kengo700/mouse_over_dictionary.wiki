@@ -1,1 +1,6 @@
-Welcome to the mouse_over_dictionary wiki!
+Mouse Over Dictionaryに関する情報をまとめるWikiページです。
+
+* ユーザー向け情報
+    * [[詳しい使い方]]
+* 開発者向け情報
+    * [[開発者向け資料]]
